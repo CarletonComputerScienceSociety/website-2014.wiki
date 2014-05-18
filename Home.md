@@ -1,0 +1,11 @@
+# Welcome to the CCSS wiki! 
+
+## About the Wiki
+
+The wiki is in place to help maintain some information about the society as well as document how to manage the website and perform regular tasks. Alongside this there will also be resources available to assist in learning the technologies used in the website's development as well as server maintenance. 
+
+## Useful Links
+
+* Creating a new website page
+* Adding a downloadable file (audio, PDF, etc.)
+* Technologies Listing
