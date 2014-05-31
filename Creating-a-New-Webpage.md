@@ -39,3 +39,5 @@ block content
 ```
 
 And the remainder of your code must be indented after that. This simply ensures that the header and footer are included and that the HTML you provide is placed into the proper location. From there on, simply use Jade. There are many resources available for this and it's pretty simple once you get the hang of it. 
+
+There is one additional helper available. If you need to load scripts specifically for a page, you may use the `block head` helper. Anything indented after the `block head` helper is code which is added in between the page's `<head></head>` tags. The title is added automatically in `views/layout.jade` using the title passed in `routes/index.js`.
