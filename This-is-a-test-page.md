@@ -1,1 +1,0 @@
-I just want to make sure anyone logged into Wiki can create a Wiki page.
