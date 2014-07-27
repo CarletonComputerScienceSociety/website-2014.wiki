@@ -13,13 +13,16 @@ This website is build on top of a node server. The necessary software can be fou
 The node package manager (npm) can be used to install two prerequisite node modules: Grunt and Bower. They can be installed by entering the following two commands in your command line.
 
 `npm install -g grunt`
+
 `npm install -g bower`
 
 ## Setting Up the Project
 Once all the above prerequisites have been installed, navigate to the root project directory in your command line. Enter the following commands.
 
 `npm install`
+
 `bower install`
+
 `grunt`
 
 At this point, the project should be up and running. In your browser, you can enter localhost:3000 and get access to the site.
