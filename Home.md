@@ -6,6 +6,7 @@ The wiki is in place to help maintain some information about the society as well
 
 ## Useful Links
 
+* [Getting started](https://github.com/CarletonComputerScienceSociety/website/wiki/Getting-Started)
 * [Creating a new webpage](https://github.com/CarletonComputerScienceSociety/website/wiki/Creating-a-New-Webpage)
 * Adding a downloadable file (audio, PDF, etc.)
 * Technologies Listing
