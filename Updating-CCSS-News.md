@@ -1,9 +1,5 @@
 # How-To: Update News of the CCSS website
 
-**IMPORTANT: This information specifically pertains to version 2 of this website**
-
-**As of August 5th, 2015 version 2 has not yet been deployed**
-
 ## Step 1: Write your article
 
 As the parser for news articles built into the website only parses markdown syntax, you will need to write your articles in markdown. This will delightfully style your news article to look like the rest of the website when you add it to the news queue!
@@ -36,7 +32,7 @@ In the unordered list inside, add a new list item element in the position you wi
 
 Add a new a new tag inside your list item: `<ccss-news></ccss-news>`. This is an angular directive designed for this website. Adding the correct attributes to the tag will make your news article display.
 
-The 3 fields a `<ccss-news>` directive supports are:
+The 3 attributes a `<ccss-news>` directive supports are:
 - 'author' (Displays the author of the article with a specialized style. Recommended if not general news.)
 - 'published'  (The date the article was written and/or published. Always recommended)
 - 'article' (The path to the article markdown file you saved. Must always be in the form `/assets/articles/<my_article_file>`. Always required for functionality)
